@@ -1,4 +1,4 @@
 # Welcome to the three-hearts wiki!
-## Manually deployment
-- Minify main.js
-- Minify main.json
+## Manual deployment
+- Minify main.js (http://jscompress.com/)
+- Minify main.json (http://www.httputility.net/json-minifier.aspx)
